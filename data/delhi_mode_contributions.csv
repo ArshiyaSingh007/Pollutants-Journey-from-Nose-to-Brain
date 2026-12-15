@@ -1,0 +1,4 @@
+mode,size_range_nm,pn_share_min,pn_share_max,share_context,hourly_conc_min_cm3,hourly_conc_min_context,hourly_conc_max_cm3,hourly_conc_max_context,source
+nucleation,12-25,0.40,0.50,"peak share around 11:00-12:00 in spring, summer and monsoon",,,18000,"peak near 11:00-12:00 in warm seasons",Gani2020_Sect3.2_Fig5
+aitken,25-100,0.40,0.60,"across seasons and hours",12000,"monsoon early morning",44300,"winter evening",Gani2020_Sect3.2_Fig5
+accumulation,100-560,0.15,0.45,"~0.15 in warm-season daytime, ~0.45 on autumn and winter nights",4200,"monsoon midday",26200,"winter evening",Gani2020_Sect3.2_Fig5

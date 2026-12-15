@@ -1,0 +1,6 @@
+scenario,activity_level,ventilation_m3_per_min,ventilation_m3_per_hour,hours_exposed_per_day,measured_or_estimated,basis
+traffic_police,light,0.012,0.72,8,estimated,"activity level assigned by us; standing with intermittent walking maps to EPA light"
+street_vendor,light,0.012,0.72,10,estimated,"activity level assigned by us; mostly standing and light handling"
+construction_worker,moderate,0.026,1.56,8,estimated,"activity level assigned by us; EPA moderate covers manual labour"
+cycle_rickshaw_puller,high,0.050,3.00,6,estimated,"activity level assigned by us; sustained cycling under load maps to EPA high / ICRP heavy exercise"
+indoor_cook,light,0.012,0.72,3,estimated,"activity level assigned by us; standing cooking. Hours from typical 2-3 h/day cooking in Indian solid-fuel homes"

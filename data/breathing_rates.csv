@@ -1,0 +1,28 @@
+source,population,activity_level,ventilation_m3_per_min,ventilation_m3_per_hour,measured_or_estimated,notes
+EPA_EFH_2011_Table6-2,adults 21 to <31,sedentary_passive,0.0042,0.252,measured,"males and females combined, mean"
+EPA_EFH_2011_Table6-2,adults 21 to <31,light,0.012,0.72,measured,"males and females combined, mean"
+EPA_EFH_2011_Table6-2,adults 21 to <31,moderate,0.026,1.56,measured,"males and females combined, mean"
+EPA_EFH_2011_Table6-2,adults 21 to <31,high,0.050,3.00,measured,"males and females combined, mean"
+EPA_EFH_2011_Table6-2,adults 31 to <41,sedentary_passive,0.0043,0.258,measured,
+EPA_EFH_2011_Table6-2,adults 31 to <41,light,0.012,0.72,measured,
+EPA_EFH_2011_Table6-2,adults 31 to <41,moderate,0.027,1.62,measured,
+EPA_EFH_2011_Table6-2,adults 31 to <41,high,0.049,2.94,measured,
+EPA_EFH_2011_Table6-2,adults 41 to <51,sedentary_passive,0.0048,0.288,measured,
+EPA_EFH_2011_Table6-2,adults 41 to <51,light,0.013,0.78,measured,
+EPA_EFH_2011_Table6-2,adults 41 to <51,moderate,0.028,1.68,measured,
+EPA_EFH_2011_Table6-2,adults 41 to <51,high,0.052,3.12,measured,
+EPA_EFH_2011_Table6-2,adults 51 to <61,sedentary_passive,0.0050,0.300,measured,
+EPA_EFH_2011_Table6-2,adults 51 to <61,light,0.013,0.78,measured,
+EPA_EFH_2011_Table6-2,adults 51 to <61,moderate,0.029,1.74,measured,
+EPA_EFH_2011_Table6-2,adults 51 to <61,high,0.053,3.18,measured,
+EPA_EFH_2011_Table6-1,adults 21 to <31,long_term_daily_average,0.0109,0.654,measured,"15.7 m3/day divided by 1440 min and 24 h"
+EPA_EFH_2011_Table6-1,adults 31 to <41,long_term_daily_average,0.0111,0.667,measured,"16.0 m3/day"
+EPA_EFH_2011_Table6-1,adults 41 to <51,long_term_daily_average,0.0111,0.667,measured,"16.0 m3/day; EPA lists 31-<41 and 41-<51 as separate rows, both 16.0"
+ICRP66_via_HPA-RPD-023_Table8,adult male,sleep,0.0075,0.45,measured,"ICRP Publication 66 Table B.15, reproduced as Table 8 of HPA-RPD-023 (Bailey & Puncher 2007), which we read directly"
+ICRP66_via_HPA-RPD-023_Table8,adult male,rest_sitting,0.0090,0.54,measured,
+ICRP66_via_HPA-RPD-023_Table8,adult male,light_exercise,0.0250,1.50,measured,
+ICRP66_via_HPA-RPD-023_Table8,adult male,heavy_exercise,0.0500,3.00,measured,"3.0 m3/h = 50 L/min, the anchor for the ICRP 66 heavy-exercise nasal fraction of 50%"
+ICRP66_via_HPA-RPD-023_Table8,adult female,sleep,0.0053,0.32,measured,
+ICRP66_via_HPA-RPD-023_Table8,adult female,rest_sitting,0.0065,0.39,measured,
+ICRP66_via_HPA-RPD-023_Table8,adult female,light_exercise,0.0208,1.25,measured,
+ICRP66_via_HPA-RPD-023_Table8,adult female,heavy_exercise,0.0450,2.70,measured,

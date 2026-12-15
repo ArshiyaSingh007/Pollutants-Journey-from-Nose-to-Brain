@@ -1,0 +1,14 @@
+# Runtime requirements for the olfactory deposition model.
+#
+#   pip install -r requirements.txt
+#
+# Python 3.10 or newer.
+#
+# Lower bounds are the versions the model was developed and verified against;
+# no upper bounds are pinned, because the model uses only long-stable APIs.
+# One exception worth knowing about: olfactory_model.py calls numpy.trapezoid,
+# which replaced numpy.trapz in NumPy 2.0, so NumPy 2.0 is a hard floor.
+
+numpy>=2.0        # numpy.trapezoid; verified on 2.5.3
+pandas>=2.0       # verified on 3.0.5
+matplotlib>=3.8   # analysis/figures.py only; verified on 3.11.2

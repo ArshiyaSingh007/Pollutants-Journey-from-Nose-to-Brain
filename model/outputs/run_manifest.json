@@ -1,0 +1,198 @@
+{
+  "model": "Nose-to-brain olfactory deposition, Days 4-7",
+  "deposition_correlation": "Garcia, Schroeter & Kimbell 2015, Inhal. Toxicol. 27(8):394-403, Eqs 1-3, Model 1A",
+  "breathing_route": "ICRP Publication 66 nasal fractions via HPA-RPD-023 Table 11",
+  "particle_data": "Gani et al. 2020, Atmos. Chem. Phys. 20:8533-8549 (Day 2-3 files)",
+  "ventilation": "US EPA Exposure Factors Handbook 2011 Table 6-2 (Day 2-3 files)",
+  "parameters": {
+    "BREATHER_TYPE": "normal_nasal_augmenter",
+    "NASAL_FRACTION_ANCHORS": {
+      "normal_nasal_augmenter": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          35.0,
+          1.0
+        ],
+        [
+          50.0,
+          0.5
+        ],
+        [
+          200.0,
+          0.5
+        ]
+      ],
+      "nose_breather": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          200.0,
+          1.0
+        ]
+      ],
+      "mouth_breather": [
+        [
+          0.0,
+          0.7
+        ],
+        [
+          9.0,
+          0.7
+        ],
+        [
+          25.0,
+          0.4
+        ],
+        [
+          50.0,
+          0.3
+        ],
+        [
+          200.0,
+          0.3
+        ]
+      ]
+    },
+    "INHALATION_FLOW_MULTIPLIER": 2.0,
+    "GARCIA_FLOW_RANGE_LPM": [
+      15.0,
+      30.0
+    ],
+    "GARCIA_ETA": {
+      "A": 28.3,
+      "B": 0.659,
+      "C": 0.502
+    },
+    "GARCIA_ETA_SD": {
+      "A": 0.7,
+      "B": 0.002,
+      "C": 0.007
+    },
+    "GARCIA_F0": {
+      "a": 0.046,
+      "b": 19.0,
+      "c": 0.42,
+      "d": 0.6
+    },
+    "GARCIA_F0_SD": {
+      "a": 0.001,
+      "b": 11.0,
+      "c": 0.05,
+      "d": 0.16
+    },
+    "OLFACTORY_AREA_CM2": 11.2,
+    "NASAL_AREA_CM2": 201.6,
+    "GARCIA_SIZE_RANGE_NM": [
+      1.0,
+      100.0
+    ],
+    "GSD_ULTRAFINE_MODE": 1.7,
+    "GSD_ACCUMULATION_MODE": 1.9,
+    "LATE_NIGHT_UF_MODE_FROM_EVENING": true,
+    "SIZE_GRID_MIN_NM": 3.0,
+    "SIZE_GRID_MAX_NM": 560.0,
+    "SIZE_GRID_POINTS": 400,
+    "KITCHEN_PN_CM3": 100000.0,
+    "KITCHEN_PN_RANGE_CM3": [
+      53000.0,
+      300000.0
+    ],
+    "KITCHEN_MODES": [
+      {
+        "cmd_nm": 30.0,
+        "gsd": 1.8,
+        "number_fraction": 0.6
+      },
+      {
+        "cmd_nm": 100.0,
+        "gsd": 2.0,
+        "number_fraction": 0.4
+      }
+    ],
+    "KITCHEN_MODES_JATHAR_WITH_NUCLEATION": {
+      "1x": [
+        {
+          "cmd_nm": 60.0,
+          "gsd": 3.0,
+          "number_fraction": 0.5
+        },
+        {
+          "cmd_nm": 1.0,
+          "gsd": 2.0,
+          "number_fraction": 0.5
+        }
+      ],
+      "10x": [
+        {
+          "cmd_nm": 60.0,
+          "gsd": 3.0,
+          "number_fraction": 0.09090909090909091
+        },
+        {
+          "cmd_nm": 1.0,
+          "gsd": 2.0,
+          "number_fraction": 0.9090909090909091
+        }
+      ]
+    },
+    "PARTICLE_DENSITY_G_CM3": 1.5,
+    "KITCHEN_PM25_UG_M3": 609.0,
+    "WORK_SCHEDULE_HOURS": {
+      "traffic_police": {
+        "morning_rush": 3.0,
+        "midday": 3.0,
+        "evening_rush": 2.0,
+        "late_night": 0.0
+      },
+      "street_vendor": {
+        "morning_rush": 2.0,
+        "midday": 5.0,
+        "evening_rush": 3.0,
+        "late_night": 0.0
+      },
+      "construction_worker": {
+        "morning_rush": 3.0,
+        "midday": 5.0,
+        "evening_rush": 0.0,
+        "late_night": 0.0
+      },
+      "cycle_rickshaw_puller": {
+        "morning_rush": 2.0,
+        "midday": 1.0,
+        "evening_rush": 3.0,
+        "late_night": 0.0
+      },
+      "indoor_cook": {
+        "morning_rush": 1.5,
+        "midday": 0.0,
+        "evening_rush": 1.5,
+        "late_night": 0.0
+      }
+    },
+    "INDOOR_SCENARIO": "indoor_cook",
+    "BOLTZMANN_J_PER_K": 1.380649e-23,
+    "TEMPERATURE_K": 310.15,
+    "AIR_VISCOSITY_PA_S": 1.89e-05,
+    "AIR_MEAN_FREE_PATH_NM": 70.5
+  },
+  "provenance_notes": {
+    "PROVENANCE_nasal_fraction": "MEASURED anchors (ICRP 66 via HPA-RPD-023 Table 11; Niinimaa switch point), ESTIMATED interpolation shape between them",
+    "PROVENANCE_inhalation_flow_multiplier": "ESTIMATED (duty-cycle argument; Garcia's own resting flow is consistent with it)",
+    "PROVENANCE_garcia": "MEASURED (published fitted coefficients, Model 1A, verified against three reported deposition values)",
+    "PROVENANCE_olfactory_area": "MEASURED (Garcia 2015 Model 1A, a 37-year-old woman's CT scan)",
+    "PROVENANCE_gsd": "ESTIMATED (no GSD in Gani 2020; range suggested in Day 2-3 NOTES.md)",
+    "PROVENANCE_late_night_mode": "ESTIMATED (scaled from evening rush by the measured night/day median diameter ratio)",
+    "PROVENANCE_kitchen_pn": "ESTIMATED (no solid-fuel kitchen number concentration exists; anchored on the Monkkonen 2005 cleaner-fuel DURING-COOKING range, 53,100-72,800 cm-3, as a floor)",
+    "PROVENANCE_kitchen_modes": "ESTIMATED (Day 2-3 construction reconciling Tiwari 2014, Shen 2017, Jathar 2020)",
+    "PROVENANCE_kitchen_modes_jathar": "MEASURED mode parameters (Jathar 2020), ESTIMATED that they survive to breathing height unchanged -- they do not; this is an upper bound",
+    "PROVENANCE_work_schedule": "ESTIMATED (ours; totals match the Day 2-3 hours_exposed_per_day)"
+  },
+  "diffusivity_calibration_factor": 0.9470217701688235,
+  "kitchen_pn_implied_by_609_ug_m3": 327394.1614911603,
+  "cells": 100
+}

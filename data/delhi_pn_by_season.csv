@@ -1,0 +1,6 @@
+season,pn_mean_cm3,pn_hourly_min_cm3,hour_of_min,pn_hourly_max_cm3,hour_of_max,peak_hours_stated,ufp_fraction_season,ufp_fraction_daytime,ufp_fraction_night,median_mobility_dia_day_nm,median_mobility_dia_night_nm,measured_or_estimated,source
+winter,52500,32400,14,77500,21,08;21,0.65,,0.55,65,80,measured,Gani2020_Sect3.1-3.2
+spring,49000,38100,15,62400,,08;21,0.75,0.85,,40,65,measured,Gani2020_Sect3.1-3.2
+summer,43400,35900,3,54200,,08;11;21,0.78,0.85,,40,65,measured,Gani2020_Sect3.1-3.2
+monsoon,35400,25800,4,43500,12,12;21,0.80,0.85,,40,65,measured,Gani2020_Sect3.1-3.2
+autumn,38000,25500,13,49200,,07;21,0.65,,0.55,65,80,measured,Gani2020_Sect3.1-3.2

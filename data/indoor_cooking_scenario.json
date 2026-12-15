@@ -1,0 +1,125 @@
+{
+  "scenario": "Indoor solid-fuel kitchen, India",
+  "mass_concentration": {
+    "pm2_5_ug_m3": 609,
+    "averaging_time": "24 h kitchen area concentration",
+    "status": "measured",
+    "source": "Balakrishnan K, Ghosh S, Ganguli B, Sambandam S, Bruce N, Barnes DF, Smith KR (2013). State and national household concentrations of PM2.5 from solid cookfuel use. Environmental Health 12:77. DOI 10.1186/1476-069X-12-77. 609 ug/m3 is the MEASURED mean 24-h kitchen-area PM2.5 in solid-cookfuel households across the four monitored states (95% CI 547-671, median 472). The paper's MODELLED national average is lower, 450 ug/m3 (95% CI 318-640); using it instead would lower the implied number concentration by a quarter.",
+    "verified": "2026-12-15, against the full text at pmc.ncbi.nlm.nih.gov/articles/PMC3851863"
+  },
+  "size_distribution": {
+    "status": "NOT MEASURED IN AN INDIAN KITCHEN - see assumptions",
+    "recommended_for_model": {
+      "form": "bimodal lognormal",
+      "mode_1": {
+        "cmd_nm": 30,
+        "gsd": 1.8,
+        "number_fraction": 0.6
+      },
+      "mode_2": {
+        "cmd_nm": 100,
+        "gsd": 2.0,
+        "number_fraction": 0.4
+      },
+      "status": "ESTIMATED - constructed by us from the sources below, not read from any single paper. KNOWN ONE-SIDED OMISSION: it carries no sub-10 nm mode, although Jathar et al. 2020 below fit one (GM 1 nm, GSD 2) to solid-fuel cookstove emissions. See omitted_sub_10nm_mode.",
+      "omitted_sub_10nm_mode": {
+        "what": "Jathar et al. 2020 fit solid-fuel cookstove emissions as GM 1 nm GSD 2 plus GM 60 nm GSD 3, with the sub-10 nm mode carrying 1x to 10x the larger mode's particle number. This construction keeps only the larger mode, re-cast as 30 nm / 100 nm to represent aged indoor air.",
+        "why_omitted": "Jathar measured at the stove. Sub-10 nm particles coagulate and deposit within minutes, and kitchen air has minutes to hours to age, so some of that mode is certainly gone by the time it is breathed. How much is unknown: nobody has measured it.",
+        "size_of_the_effect": "Substituting Jathar's own two-mode fit raises the size-integrated olfactory deposition efficiency by 10x (sub-10 nm mode at 1x number) to 21x (at 10x number), because olfactory deposition peaks at 1-2 nm. This is larger than every other uncertainty in the project combined, and it is one-sided upward.",
+        "status": "NOT in the central case; run as a bound in model/outputs/sensitivity.csv under parameter KITCHEN_MODES."
+      }
+    },
+    "supporting_evidence": [
+      {
+        "source": "Tiwari et al. 2014, Atmospheric Pollution Research 5:145-150, DOI 10.5094/APR.2014.018",
+        "setting": "Indian household fuels (firewood, coal, dung cake, kerosene, LPG) measured by SMPS. Generation setting NOT CONFIRMED: the abstract does not say whether the aerosol was produced in a laboratory burn or in a kitchen, and the full text is behind ScienceDirect's block. The title ('generated from household fuels') implies controlled generation.",
+        "findings": {
+          "gm_diameter_range_nm": [
+            48,
+            152
+          ],
+          "highest_gm_diameter_fuel": "dung cake",
+          "lowest_gm_diameter_fuels": [
+            "LPG",
+            "coal"
+          ],
+          "biomass_number_concentration_cm3": "order 1e7",
+          "gsd_note": "solid biomass gave wider dispersion (higher GSD) than kerosene or LPG; per-fuel GM and GSD values are in the paper's table, which we could not open (ScienceDirect blocks automated fetches)"
+        },
+        "status": "measured, partially retrieved",
+        "verified": "2026-12-15: citation, GM range 48-152 nm, dung cake highest, biomass number concentration order 1e7 cm-3 all confirmed against the AGRIS record of the abstract. Per-fuel table still not retrieved."
+      },
+      {
+        "source": "Shen et al. 2017, Environ. Sci. Technol. 51(11):6522-6532",
+        "setting": "laboratory, 11 cookstove-fuel systems",
+        "findings": {
+          "distribution_shapes": "unimodal peaking 30-40 nm, unimodal peaking below 30 nm, or bimodal",
+          "f30_solid_fuels_percent": [
+            73,
+            88
+          ],
+          "f30_lpg_percent": [
+            13,
+            21
+          ],
+          "f30_alcohol_percent": [
+            35,
+            41
+          ],
+          "f30_kerosene_percent": [
+            73,
+            80
+          ],
+          "number_emission_factor_solid_fuels_per_MJ": "1e14 to 1e15",
+          "number_emission_factor_lpg_alcohol_per_MJ": "about 1e11",
+          "moisture_note": "high-moisture wood emitted far more UFP than low-moisture wood",
+          "f30_all_11_systems_percent": [
+            13,
+            88
+          ],
+          "per_fuel_f30_note": "The abstract states only the 13-88% range across all 11 systems. The per-fuel f30 values below could not be re-verified in this pass (full text not reachable); they are consistent with it, in that LPG 13 and solid fuel 88 sit exactly at its two ends, but treat them as unverified."
+        },
+        "status": "measured; per-fuel values unverified",
+        "verified": "2026-12-15: citation, laboratory setting, f30 range 13-88% across 11 systems, and the three distribution shapes confirmed against the abstract (PMID 28485591). Volume/pages not confirmed."
+      },
+      {
+        "source": "Jathar et al. 2020, Aerosol Sci. Technol. 54(10):1231-1243, DOI 10.1080/02786826.2020.1769837",
+        "setting": "biofuel and fossil-fuel cookstoves, sub-10 nm focus",
+        "findings": {
+          "fitted_median_solid_fuel_distribution": "bimodal lognormal; small mode GM about 1 nm GSD 2, large mode GM 60 nm GSD 3",
+          "sensitivity_case_large_mode": "GM 30 nm, GSD 2",
+          "fraction_below_11_nm_three_stone_fire": 0.43
+        },
+        "status": "measured",
+        "verified": "2026-12-15: citation, 54(10):1231-1243, DOI, large mode GM 60 nm GSD 3, small mode GM 1 nm GSD 2 at 1x-10x the larger mode's number, and the GM 30 nm GSD 2 sensitivity case all confirmed against the NSF-PAR full text. Caution: the paper's Sect 2.2 gives the large mode GSD as 3 and its Sect 3.3 as 2."
+      },
+      {
+        "source": "Monkkonen P, Pai P, Maynard A, Lehtinen KEJ, Hameri K, Rechkemmer P, Ramachandran G, Prasad B, Kulmala M (2005). Fine particle number and mass concentration measurements in urban Indian households. Science of the Total Environment 347:131-147.",
+        "setting": "urban Indian households, Nagpur and Mysore, CPC (>10 nm), no size bins",
+        "findings": {
+          "cooking_1h_mean_indoor_cm3_nagpur_lpg": [
+            4400,
+            101000
+          ],
+          "cooking_1min_peak_cm3": "over 300000",
+          "mysore_lpg_during_cooking_cm3": [
+            24000,
+            53100
+          ],
+          "mysore_kerosene_during_cooking_cm3": [
+            35500,
+            72800
+          ]
+        },
+        "status": "measured",
+        "note": "Number concentrations only, for CLEANER fuels than a solid-fuel chulha, so a floor and not the solid-fuel case. Do NOT quote this as '24,000-101,000 cm-3 during cooking': 24,000 is the Mysore LPG mean OUTSIDE cooking periods and 101,000 is the Nagpur one-hour maximum, from different sites and different averaging. The during-cooking one-hour means are 53,100 (Mysore LPG) and 72,800 (Mysore kerosene) cm-3.",
+        "verified": "2026-12-15: author order, citation, the Mysore before/after-cooking pairs, the 101,000 cm-3 Nagpur one-hour maximum, the >300,000 cm-3 one-minute peak, the CPC 3007 (>10 nm) instrument and the absence of any size bins all confirmed against the full text (stacks.cdc.gov/view/cdc/189843)."
+      }
+    ]
+  },
+  "exposure_time": {
+    "hours_per_day": 3,
+    "status": "ESTIMATED",
+    "note": "typical reported cooking duration in Indian solid-fuel homes; not taken from a specific measurement here"
+  }
+}

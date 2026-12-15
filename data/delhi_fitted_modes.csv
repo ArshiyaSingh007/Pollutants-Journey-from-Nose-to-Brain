@@ -1,0 +1,21 @@
+season,time_of_day,mode1_dia_nm,mode2_dia_nm,mode3_dia_nm,n_modes,measured_or_estimated,source
+winter,morning_rush,39,122,,2,measured,Gani2020_Table3_via_text
+autumn,morning_rush,35,120,234,3,measured,Gani2020_Table3_via_text
+spring,morning_rush,28,122,,2,measured,Gani2020_Table3_via_text
+summer,morning_rush,21,100,,2,measured,Gani2020_Table3_via_text
+monsoon,morning_rush,23,110,,2,measured,Gani2020_Table3_via_text
+winter,midday,26,125,,2,measured,Gani2020_Table3_via_text
+autumn,midday,29,122,,2,measured,Gani2020_Table3_via_text
+spring,midday,19,100,,2,measured,Gani2020_Table3_via_text
+summer,midday,26,111,,2,measured,Gani2020_Table3_via_text
+monsoon,midday,27,90,177,3,measured,Gani2020_Table3_via_text
+winter,evening_rush,35,88,,2,measured,Gani2020_Table3_via_text
+autumn,evening_rush,39,103,,2,measured,Gani2020_Table3_via_text
+spring,evening_rush,28,80,,2,measured,Gani2020_Table3_via_text
+summer,evening_rush,30,89,,2,measured,Gani2020_Table3_via_text
+monsoon,evening_rush,27,76,203,3,measured,Gani2020_Table3_via_text
+winter,late_night,,120,,2,partial,"Gani2020 text gives accumulation mode only; ultrafine mode diameter not stated"
+autumn,late_night,,120,,2,partial,"Gani2020 text gives accumulation mode only"
+spring,late_night,,120,,2,partial,"Gani2020 text gives accumulation mode only"
+summer,late_night,,100,,2,partial,"Gani2020 text gives accumulation mode only"
+monsoon,late_night,,100,,2,partial,"Gani2020 text gives accumulation mode only"
